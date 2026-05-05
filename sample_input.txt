@@ -1,0 +1,11 @@
+Research topic:
+How does a CNN work?
+
+Audience:
+College students
+
+Output:
+Essay format
+
+Constraints:
+Keep it practical, simple, and useful for students.
